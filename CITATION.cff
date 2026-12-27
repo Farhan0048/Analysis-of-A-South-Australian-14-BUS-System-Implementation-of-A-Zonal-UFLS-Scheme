@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "The project license requires a citation in publications that reuse the covered material or report results generated with it."
+authors:
+  - family-names: Hamid
+    given-names: Farhan
+title: "Analysis of A South Australian 14 BUS System Implementation of A Zonal UFLS Scheme"
+url: "https://github.com/Farhan0048/Analysis-of-A-South-Australian-14-BUS-System-Implementation-of-A-Zonal-UFLS-Scheme"
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Hamid
+      given-names: Farhan
+  title: "Analysis of A South Australian 14 BUS System Implementation of A Zonal UFLS Scheme"
+  year: 2024
+  url: "https://github.com/Farhan0048/Analysis-of-A-South-Australian-14-BUS-System-Implementation-of-A-Zonal-UFLS-Scheme"
